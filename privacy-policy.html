@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Chunzhen Video Factory &amp; Capital &amp; Clause</title>
-  <meta name="description" content="Privacy Policy for Chunzhen Video Factory (YF Studio Control) and Capital &amp; Clause detailing Google OAuth 2.0 and YouTube API data collection, usage, retention, and Limited Use compliance." />
+  <title>Privacy Policy — Studio Ops Control</title>
+  <meta name="description" content="Privacy Policy for Studio Ops Control detailing Google OAuth 2.0 and YouTube API data handling and Limited Use compliance." />
   <style>
     :root {
       --bg: #0B0D12;
@@ -22,7 +22,7 @@
       color: var(--text);
       line-height: 1.7;
     }
-    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 56px; }
     header {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
       padding-bottom: 20px; border-bottom: 1px solid var(--border);
@@ -30,25 +30,25 @@
     .brand { font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; }
     nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-size: 14px; }
     nav a:hover, nav a.active { color: var(--gold); }
-    h1 { margin: 28px 0 6px; font-size: clamp(24px, 3.6vw, 34px); }
-    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    h1 { margin: 28px 0 6px; font-size: clamp(24px, 3.6vw, 32px); }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
     section {
-      margin-bottom: 20px; padding: 22px; border-radius: 12px;
+      margin-bottom: 18px; padding: 20px; border-radius: 12px;
       background: var(--surface); border: 1px solid var(--border);
     }
-    h2 { margin-top: 0; font-size: 18px; color: var(--gold); }
+    h2 { margin-top: 0; font-size: 17px; color: var(--gold); }
     p, li { color: var(--muted); font-size: 15px; }
     ul { padding-left: 20px; margin: 8px 0 0; }
-    li { margin-bottom: 8px; }
+    li { margin-bottom: 6px; }
     code { background: #1B2130; padding: 2px 6px; border-radius: 5px; color: #F0D278; font-size: 13px; }
     a { color: var(--gold); }
-    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <a class="brand" href="./index.html">Chunzhen Video Factory · Capital &amp; Clause</a>
+      <a class="brand" href="./index.html">Studio Ops Control</a>
       <nav aria-label="Primary Navigation">
         <a href="./index.html">Home</a>
         <a href="./privacy-policy.html" class="active">Privacy Policy</a>
@@ -58,75 +58,47 @@
 
     <main>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective Date: December 24, 2026 &middot; Updated: December 27, 2026 &middot; Applications: Chunzhen Video Factory (YF Studio Control) &amp; Capital &amp; Clause &middot; Developer: Chunzhen Media</p>
+      <p class="meta">Updated: December 27, 2026 &middot; Application: Studio Ops Control</p>
 
       <section>
-        <h2>1. Introduction &amp; Application Purpose</h2>
+        <h2>1. Data Accessed</h2>
+        <p>When explicitly authorized via Google OAuth 2.0, <strong>Studio Ops Control</strong> requests only the YouTube API scopes needed for creator-managed workflows:</p>
+        <ul>
+          <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Upload rendered videos and thumbnails as Private or Unlisted drafts.</li>
+          <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — Update creator-approved video metadata and comment replies.</li>
+          <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Read connected channel details and uploaded video lists.</li>
+          <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code> — Retrieve channel and video analytics metrics.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Local Storage &amp; No Third-Party Sharing</h2>
         <p>
-          This Privacy Policy describes how <strong>Chunzhen Video Factory</strong> (including its desktop studio server and <strong>YF Studio Control</strong> companion app) and <strong>Capital &amp; Clause</strong> ("the Application") collect, use, store, and safeguard information accessed via Google OAuth 2.0 and YouTube API Services.
+          OAuth tokens and cached analytics are stored strictly on the creator's local workstation.
+          We do not sell or share Google API data with third parties, serve ads, or use Google user data to train generalized AI/ML models.
         </p>
       </section>
 
       <section>
-        <h2>2. Google &amp; YouTube Data Accessed</h2>
-        <p>When a channel owner explicitly authorizes the Application via Google's OAuth 2.0 consent flow, we request only the permissions needed to deliver studio management features:</p>
-        <ul>
-          <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Allows the creator to upload rendered video files and thumbnails as Private or Unlisted drafts directly from the studio dashboard to their selected YouTube channel.</li>
-          <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — Allows the creator to update metadata (titles, descriptions, tags, playlists) and publish creator-approved replies to viewer comments.</li>
-          <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Allows reading connected channel details, uploaded video identifiers, and basic video metadata for display in the Studio cockpit.</li>
-          <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code> — Allows retrieving channel and video analytics metrics (views, impressions, CTR, watch time, and average view duration) to help the creator evaluate content performance.</li>
-        </ul>
-        <p>We do not access, collect, or request your Google password, Gmail inbox, Google Contacts, Photos, or unrelated personal Google Drive documents.</p>
-      </section>
-
-      <section>
-        <h2>3. How Data Is Used</h2>
-        <ul>
-          <li>Displaying channel dashboards, upload history, and audience retention insights inside your Studio cockpit and paired mobile control app.</li>
-          <li>Executing video draft uploads, metadata edits, and comment responses solely upon explicit creator triggers.</li>
-          <li>Refreshing short-lived OAuth 2.0 access tokens automatically during background synchronization configured by the channel owner.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>4. Data Storage, Security &amp; No Third-Party Sharing</h2>
-        <ul>
-          <li><strong>Local-First Storage:</strong> OAuth credentials, refresh tokens, and cached YouTube Analytics metrics are stored strictly inside your local workstation studio directory (<code>ops/</code> and SQLite database) and paired device secure storage. We do not operate a centralized tracking server or sell/share your data with advertisers or data brokers.</li>
-          <li><strong>No AI Model Training:</strong> Data received from Google API Services is never used to train generalized or third-party artificial intelligence or machine learning models.</li>
-          <li><strong>Limited Transfer:</strong> Data is never transferred to external third parties except as strictly required to communicate directly with official Google/YouTube API endpoints or as required by applicable law.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>5. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+        <h2>3. Google API Limited Use Compliance</h2>
         <p>
-          Chunzhen Video Factory and Capital &amp; Clause's use and transfer to any other app of information received from Google APIs will adhere to the
+          Studio Ops Control's use and transfer to any other app of information received from Google APIs adheres to the
           <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
           including the <strong>Limited Use requirements</strong>.
         </p>
       </section>
 
       <section>
-        <h2>6. Data Retention &amp; Deletion</h2>
+        <h2>4. Revocation &amp; Contact</h2>
         <p>
-          OAuth tokens and analytics records are retained only for as long as you keep your YouTube channel connected to the Application.
-          You may revoke the Application's permissions at any moment via your
-          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a> page, or delete the stored channel OAuth file locally inside your Studio settings.
-          To request verification or permanent removal of any support-related correspondence, email <a href="mailto:qdat358@gmail.com">qdat358@gmail.com</a> or <a href="mailto:datphanquoc@gmail.com">datphanquoc@gmail.com</a> and requests will be completed within 48 hours.
-        </p>
-      </section>
-
-      <section>
-        <h2>7. Contact Information</h2>
-        <p>
-          If you have any questions regarding this Privacy Policy or data handling practices for Chunzhen Video Factory or Capital &amp; Clause, please contact us at
-          <a href="mailto:qdat358@gmail.com">qdat358@gmail.com</a> or <a href="mailto:datphanquoc@gmail.com">datphanquoc@gmail.com</a>.
+          You may revoke access at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a> or delete local credentials directly on your machine.
+          For privacy or support inquiries, contact <a href="mailto:datphanquoc@gmail.com">datphanquoc@gmail.com</a>.
         </p>
       </section>
     </main>
 
     <footer>
-      <span>&copy; 2026 Chunzhen Media &middot; <a href="./index.html">Back to Home</a> &middot; <a href="./terms.html">Terms of Service</a></span>
+      <span>&copy; 2026 Studio Ops Control &middot; <a href="./index.html">Back to Home</a> &middot; <a href="./terms.html">Terms of Service</a></span>
     </footer>
   </div>
 </body>
